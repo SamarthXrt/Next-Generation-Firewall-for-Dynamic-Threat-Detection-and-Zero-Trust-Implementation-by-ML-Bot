@@ -1,0 +1,22 @@
+# Include documentation
+include README.md
+include LICENSE
+include requirements.txt
+
+# Include configuration files
+include config.py
+
+# Include data directory structure (but not the data itself)
+recursive-include data README.md
+
+# Exclude data files (they're too large)
+exclude data/*.csv
+exclude data/*.db
+exclude data/*.pkl
+exclude data/*.pcap
+
+# Exclude cache and temporary files
+global-exclude __pycache__
+global-exclude *.py[cod]
+global-exclude *.log
+global-exclude *.tmp
